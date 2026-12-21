@@ -2,6 +2,8 @@
 
 Welcome to my TryHackMe repository!
 
+You can go forward to my TryHackMe account: https://tryhackme.com/p/asyatyra
+
 This repository documents my hands-on learning journey in cybersecurity through practical labs and exercises on [TryHackMe](https://tryhackme.com/).
 
 As someone building a foundation in IT and cybersecurity, I use these exercises to strengthen my technical knowledge, explore different security concepts, and gain practical experience through simulated environments.
