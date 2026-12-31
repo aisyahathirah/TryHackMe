@@ -18,27 +18,34 @@ A Blue Team consists of cybersecurity professionals who focus on defending syste
 | SOC Engineer | Maintains and troubleshoots SOC infrastructure, such as SIEM systems. |
 | Threat Researcher | Studies threat actors and analyses their tactics and techniques. |
 
-## Practical Scenarios
+## Practical Challenge: Blue Team Role Assignment
 
-The lesson introduced several scenarios to demonstrate how each position contributes to security operations:
+I completed an interactive challenge where I was given different cybersecurity scenarios and had to identify and assign the most suitable Blue Team professional to each issue.
 
-1. **Firewall Brute-Force Alert:** SOC L1 Analyst handles the initial alert triage.
-2. **Phishing Malware Investigation:** SOC L2 Analyst performs a deeper analysis.
-3. **Ransomware Attack:** CERT Lead coordinates the immediate incident response.
-4. **PCI DSS Audit:** GRC Auditor assists with compliance requirements.
-5. **Website Vulnerability Assessment:** Penetration Tester checks for security weaknesses.
-6. **SIEM Storage Issue:** SOC Engineer investigates the technical problem.
-7. **FIN7 Threat Group:** Threat Researcher analyses the group's tactics and activities.
+The scenarios included:
+
+1. **Firewall Brute-Force Alert:** SOC L1 Analyst
+2. **Phishing Malware Investigation:** SOC L2 Analyst
+3. **Ransomware Attack:** CERT Lead
+4. **PCI DSS Audit:** GRC Auditor
+5. **Website Vulnerability Assessment:** Penetration Tester
+6. **SIEM Storage Issue:** SOC Engineer
+7. **FIN7 Threat Group Investigation:** Threat Researcher
+
+This challenge helped me understand how different Blue Team professionals contribute to an organisation's cybersecurity operations and apply my knowledge to real-world scenarios.
 
 ## Key Takeaways
 
 - A SOC consists of different cybersecurity professionals with specialised responsibilities.
 - Each position contributes to protecting an organisation from cyber threats.
+- Different security issues require different expertise.
 - Effective security operations require collaboration between different Blue Team roles.
-- Understanding these roles helps me understand how a real-world SOC operates.
+- The practical challenge helped me identify the appropriate professional for different cybersecurity scenarios.
 
 ---
 
 **Learning Source:** TryHackMe – SOC Analyst Level 1
 
 **Topic:** Introduction to Blue Team Roles
+
+**Practical Activity:** Blue Team Role Assignment Challenge
